@@ -1,13 +1,13 @@
 {
-  "versionCode": 19,
-  "versionName": "1.6.1",
-  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet-Beta/releases/download/v1.6.1/YummySkillet-v1.6.1-release.apk",
-  "sha256": "69920ea0e639acc083c26507ef8f289c485d9c1a4d08f05e1fb617136490cdd4",
-  "sizeBytes": 12072303,
-  "publishedAt": "2026-12-23T02:54:42Z",
+  "versionCode": 21,
+  "versionName": "1.6.3",
+  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet-Beta/releases/download/v1.6.3/YummySkillet-v1.6.3-release.apk",
+  "sha256": "a0d5ea991592e8893f146f14ac50aa5ecdbc7da5f03bf24a0b91cc2ff57c8ffb",
+  "sizeBytes": 12089603,
+  "publishedAt": "2026-12-23T03:27:13Z",
   "notes": {
-    "en": "Added the 5-step Shopping Planner (unit conversion, pantry check, and pack-size rounding), and expanded the Christmas seasonal theme with global falling snow across all tabs, string lights, thicker snowdrifts, holly on the active tab, an updated banner, and a mini ginger Christmas kitten that occasionally walks or peeks along the bottom bar.",
-    "ru": "Добавлен 5-шаговый планировщик покупок (конвертация единиц, проверка запасов дома и округление до размеров упаковок), а также расширена новогодняя тема: падающий снег на всех вкладках, гирлянда под верхней панелью, более пышные сугробы, остролист на активной вкладке, обновлённый баннер «Не знаете, что приготовить?» и рыжий новогодний котёнок, который периодически прогуливается или выглядывает у нижней панели."
+    "en": "Refined the Christmas snowfall (soft realistic snowflakes and crystals, lively launch intro that calms into a gentle breeze, snow tucked behind cards), added an always-visible snowflake button in the top bar to pause/resume snow, and added a second geometric green-to-teal LimeBit fox-kitten mascot that walks opposite the ginger kitten, peeks up, and plays with it along the bottom bar.",
+    "ru": "Улучшен новогодний снегопад (мягкие реалистичные снежинки и кристаллы, живое начало с плавным переходом в спокойный фоновый бриз, снег за карточками), добавлена кнопка со снежинкой в верхней панели для включения и паузы снега, а также второй геометрический зелёно-бирюзовый котёнок-лисёнок LimeBit — он ходит навстречу рыжему котёнку, выглядывает из-за сугроба и играет с ним у нижней панели."
   },
   "minAndroidSdk": 26,
   "mandatory": false
