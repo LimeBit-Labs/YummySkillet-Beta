@@ -1,13 +1,13 @@
 {
-  "versionCode": 21,
-  "versionName": "1.6.3",
-  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet-Beta/releases/download/v1.6.3/YummySkillet-v1.6.3-release.apk",
-  "sha256": "a0d5ea991592e8893f146f14ac50aa5ecdbc7da5f03bf24a0b91cc2ff57c8ffb",
+  "versionCode": 22,
+  "versionName": "1.6.4",
+  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet-Beta/releases/download/v1.6.4/YummySkillet-v1.6.4-release.apk",
+  "sha256": "c352792bd198ff674872cd87fcf9d2b3bbdecd36eaaf0516d9e84b4fcf9f5f43",
   "sizeBytes": 12089603,
-  "publishedAt": "2026-12-23T03:27:13Z",
+  "publishedAt": "2026-12-23T03:41:51Z",
   "notes": {
-    "en": "Refined the Christmas snowfall (soft realistic snowflakes and crystals, lively launch intro that calms into a gentle breeze, snow tucked behind cards), added an always-visible snowflake button in the top bar to pause/resume snow, and added a second geometric green-to-teal LimeBit fox-kitten mascot that walks opposite the ginger kitten, peeks up, and plays with it along the bottom bar.",
-    "ru": "Улучшен новогодний снегопад (мягкие реалистичные снежинки и кристаллы, живое начало с плавным переходом в спокойный фоновый бриз, снег за карточками), добавлена кнопка со снежинкой в верхней панели для включения и паузы снега, а также второй геометрический зелёно-бирюзовый котёнок-лисёнок LimeBit — он ходит навстречу рыжему котёнку, выглядывает из-за сугроба и играет с ним у нижней панели."
+    "en": "Refined the face of the LimeBit fox-kitten mascot: a glossy rounded nose, a connected smile, a soft muzzle and rosy cheeks.",
+    "ru": "Доработана мордочка котёнка-лисёнка LimeBit: блестящий округлый носик, аккуратная улыбка, мягкая мордочка и розовые щёчки."
   },
   "minAndroidSdk": 26,
   "mandatory": false
