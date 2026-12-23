@@ -1,13 +1,13 @@
 {
-  "versionCode": 17,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet-Beta/releases/download/v1.5.1/YummySkillet-v1.5.1-release.apk",
-  "sha256": "e801a31e7eb1b2277de4b6994ad1d07a51ba6fa75b42b44b4e02c215ff07d585",
-  "sizeBytes": 11926223,
-  "publishedAt": "2026-12-21T15:56:54Z",
+  "versionCode": 19,
+  "versionName": "1.6.1",
+  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet-Beta/releases/download/v1.6.1/YummySkillet-v1.6.1-release.apk",
+  "sha256": "69920ea0e639acc083c26507ef8f289c485d9c1a4d08f05e1fb617136490cdd4",
+  "sizeBytes": 12072303,
+  "publishedAt": "2026-12-23T02:54:42Z",
   "notes": {
-    "en": "Added a last-checked timestamp and a persistent Update available button in Settings -> About when an update is deferred.",
-    "ru": "Добавлено время последней проверки и кнопка «Доступно обновление» в разделе Настройки → О приложении, если обновление было отложено."
+    "en": "Added the 5-step Shopping Planner (unit conversion, pantry check, and pack-size rounding), and expanded the Christmas seasonal theme with global falling snow across all tabs, string lights, thicker snowdrifts, holly on the active tab, an updated banner, and a mini ginger Christmas kitten that occasionally walks or peeks along the bottom bar.",
+    "ru": "Добавлен 5-шаговый планировщик покупок (конвертация единиц, проверка запасов дома и округление до размеров упаковок), а также расширена новогодняя тема: падающий снег на всех вкладках, гирлянда под верхней панелью, более пышные сугробы, остролист на активной вкладке, обновлённый баннер «Не знаете, что приготовить?» и рыжий новогодний котёнок, который периодически прогуливается или выглядывает у нижней панели."
   },
   "minAndroidSdk": 26,
   "mandatory": false
