@@ -2,12 +2,12 @@
   "versionCode": 23,
   "versionName": "1.6.5",
   "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet-Beta/releases/download/v1.6.5/YummySkillet-v1.6.5-release.apk",
-  "sha256": "8a4642c36bbcd3072b0b672f5772394f74947af318f7827c376d064a17ccf9bd",
-  "sizeBytes": 12112499,
-  "publishedAt": "2026-12-23T16:00:03Z",
+  "sha256": "3c5745a01b306ca61e1ba444cf67c16ef2f61a0a4df02b28e1cb6a345ddd781c",
+  "sizeBytes": 12113235,
+  "publishedAt": "2026-12-23T16:37:42Z",
   "notes": {
-    "en": "Added a festive Christmas adaptive launcher icon that automatically matches the Christmas theme toggle (updates when you leave the app; existing home-screen shortcuts may need re-adding).",
-    "ru": "Добавлена праздничная новогодняя иконка приложения, которая переключается вместе с новогодней темой (обновляется при выходе из приложения; ярлык на рабочем столе может потребоваться добавить заново)."
+    "en": "Added a festive Christmas launcher icon (updates when you leave the app; existing home-screen shortcuts may need re-adding).",
+    "ru": "Добавлена праздничная новогодняя иконка приложения (обновляется при выходе из приложения; ярлык на рабочем столе может потребоваться добавить заново)."
   },
   "minAndroidSdk": 26,
   "mandatory": false
