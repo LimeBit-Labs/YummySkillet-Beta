@@ -1,14 +1,15 @@
 {
-  "versionCode": 24,
-  "versionName": "1.6.6",
-  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet-Beta/releases/download/v1.6.6/YummySkillet-v1.6.6-release.apk",
-  "sha256": "35aa457917c1733425e3ed60e79c017a7d62f853ef098d397801de5a1d0a2184",
-  "sizeBytes": 12352165,
-  "publishedAt": "2026-12-23T20:28:26Z",
+  "versionCode": 26,
+  "versionName": "1.6.8",
+  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet-Beta/releases/download/v1.6.8/YummySkillet-v1.6.8-release.apk",
+  "sha256": "59fc62525ffbc91352de283e57a31339dfd6daf414b93998b933b1e35751a815",
+  "sizeBytes": 9367761,
+  "publishedAt": "2027-01-01T21:40:46Z",
   "notes": {
-    "en": "Added seasonal Christmas and New Year greeting popups with warm wishes. 🎄✨",
-    "ru": "Добавлены праздничные рождественские и новогодние поздравления с тёплыми пожеланиями. 🎄✨"
+    "en": "Updated the classic and Christmas YummySkillet app icons and in-app branding to the new LimeBit geometric skillet design.",
+    "ru": "Обновлены классическая и новогодняя иконки приложения YummySkillet, а также оформление внутри приложения в новом геометрическом стиле LimeBit."
   },
   "minAndroidSdk": 26,
-  "mandatory": false
+  "mandatory": true,
+  "minSupportedVersionCode": 26
 }
