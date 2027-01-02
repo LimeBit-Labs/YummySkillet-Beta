@@ -1,13 +1,13 @@
 {
-  "versionCode": 27,
-  "versionName": "1.6.9",
-  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet-Beta/releases/download/v1.6.9/YummySkillet-v1.6.9-release.apk",
-  "sha256": "d677917312d3716cc9537a146c04c262beccaa91df88b20d9e0a1ca591863f40",
-  "sizeBytes": 9538465,
-  "publishedAt": "2027-01-01T22:29:17Z",
+  "versionCode": 28,
+  "versionName": "1.6.10",
+  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet-Beta/releases/download/v1.6.10/YummySkillet-v1.6.10-release.apk",
+  "sha256": "31a96d1f60e8f5f87c9d677d241a740355bc0eb2987133e16951a7048e5586ad",
+  "sizeBytes": 9380585,
+  "publishedAt": "2027-01-02T01:30:28Z",
   "notes": {
-    "en": "Updated the classic and Christmas YummySkillet app icons.",
-    "ru": "Обновлены классическая и новогодняя иконки приложения YummySkillet."
+    "en": "New app icons: a clean, minimal skillet with a fried egg, plus a Christmas version with a Santa hat.",
+    "ru": "Новые иконки приложения: лаконичная сковорода с яичницей и новогодний вариант с колпаком Санты."
   },
   "minAndroidSdk": 26,
   "mandatory": false,
